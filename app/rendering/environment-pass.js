@@ -1,5 +1,6 @@
 import { BlendState, DepthStencilState, Matrix, RasterizerState, RenderTarget2D, RenderTargetCube, SamplerState, SurfaceFormat, Texture2D, TextureColorSpace, TextureLoadOptions, Vector2, Vector3, Vector4 } from "@glooper/framework";
 import { CAMERA_CONFIG } from "../camera-config.js";
+import { loadBatch } from "../load-batch.js";
 import { INTERIOR_CONFIG } from "../scene/interior/interior-config.js";
 import { InteriorRenderScene } from "../scene/interior/interior-render-scene.js";
 import { SceneLightingState } from "./scene-lighting-state.js";
@@ -68,10 +69,8 @@ export class EnvironmentPass {
         this.filterShader.setInt(C.inputCube, C.filterSlot);
     }
     static async create(content, programs, post) {
-        const faces = [];
         const options = new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.srgb, true);
-        for (let i = 0; i < C.faces.length; i += 1)
-            faces.push(await content.loadTexture2D(C.faces[i] + INTERIOR_CONFIG.imageExtension, options));
+        const faces = await loadBatch(C.faces.map(face => () => content.loadTexture2D(face + INTERIOR_CONFIG.imageExtension, options)));
         return new EnvironmentPass(content.graphicsDevice, faces, programs, post);
     }
     get sky() { return this.settingsValue.clone(); }

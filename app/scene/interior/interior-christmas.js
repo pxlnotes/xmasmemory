@@ -5,15 +5,20 @@ import { InteriorBoxCollider } from "./interior-collider-data.js";
 import { INTERIOR_CONFIG } from "./interior-config.js";
 import { INTERIOR_CHRISTMAS_CONFIG as CONFIG } from "./interior-christmas-config.js";
 import { treeLayout } from "./interior-mesh-layout.js";
+import { loadBatch } from "../../load-batch.js";
 /** Shared PBR textures and foliage cutout; AO and physics are intentionally excluded. */
 export async function appendChristmasPreview(content, scene, assets) {
     if (!CONFIG.enabled)
         return;
     const model = await content.loadModel(CONFIG.model, new ModelLoadOptions(true, false, treeLayout()));
-    const albedo = await content.loadTexture2D(CONFIG.albedo + INTERIOR_CONFIG.imageExtension, new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.srgb, true));
-    const normal = await content.loadTexture2D(CONFIG.normal + INTERIOR_CONFIG.imageExtension, new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.linear, true));
-    const metallic = await content.loadTexture2D(CONFIG.metallic + INTERIOR_CONFIG.imageExtension, new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.linear, true));
-    const roughness = await content.loadTexture2D(CONFIG.roughness + INTERIOR_CONFIG.imageExtension, new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.linear, true));
+    const colorOptions = new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.srgb, true);
+    const dataOptions = new TextureLoadOptions(INTERIOR_CONFIG.maximumTextureDimension, TextureColorSpace.linear, true);
+    const [albedo, normal, metallic, roughness] = await loadBatch([
+        () => content.loadTexture2D(CONFIG.albedo + INTERIOR_CONFIG.imageExtension, colorOptions),
+        () => content.loadTexture2D(CONFIG.normal + INTERIOR_CONFIG.imageExtension, dataOptions),
+        () => content.loadTexture2D(CONFIG.metallic + INTERIOR_CONFIG.imageExtension, dataOptions),
+        () => content.loadTexture2D(CONFIG.roughness + INTERIOR_CONFIG.imageExtension, dataOptions),
+    ]);
     const firstMaterial = assets.materials.length;
     // Direct roughness/metallic path: no smoothness inversion or ORM bake; material AO remains neutral (1).
     assets.materials.push(new PbrMaterial(CONFIG.opaqueMaterial, albedo, normal, roughness, metallic, assets.white, assets.black, MaterialSurface.opaque));

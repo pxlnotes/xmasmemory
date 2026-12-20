@@ -3,6 +3,7 @@ import { PbrMaterial, MaterialMapping, MaterialSurface } from "../pbr-material.j
 import { MATERIAL_CONFIG } from "../material-config.js";
 import { INTERIOR_CONFIG as CONFIG } from "./interior-config.js";
 import { constantMap, resolveTextureAsset } from "./interior-texture-assets.js";
+import { loadBatch } from "../../load-batch.js";
 /** Async input preparation. The renderer bakes these exact sources into precision-matched ORM targets. */
 export class InteriorMaterials {
     content;
@@ -43,10 +44,12 @@ export class InteriorMaterials {
             throw new Error(`Missing wall material: ${CONFIG.wallA}`);
         const { metallic, metallicSize } = this.ormSources[index];
         const root = CONFIG.wallTextures + name, baseColor = root + CONFIG.albedoSuffix;
-        const albedo = await this.loadTexture(baseColor, TextureColorSpace.srgb);
-        const normal = await this.loadTexture(root + CONFIG.normalSuffix, TextureColorSpace.linear);
-        const roughness = await this.loadTexture(baseColor + CONFIG.roughnessSuffix, TextureColorSpace.linear);
-        const ao = hasAo ? await this.loadTexture(baseColor + CONFIG.aoSuffix, TextureColorSpace.linear) : this.white;
+        const [albedo, normal, roughness, ao] = await loadBatch([
+            () => this.loadTexture(baseColor, TextureColorSpace.srgb),
+            () => this.loadTexture(root + CONFIG.normalSuffix, TextureColorSpace.linear),
+            () => this.loadTexture(baseColor + CONFIG.roughnessSuffix, TextureColorSpace.linear),
+            async () => hasAo ? this.loadTexture(baseColor + CONFIG.aoSuffix, TextureColorSpace.linear) : this.white,
+        ]);
         const wall = new PbrMaterial(name, albedo, normal, roughness, metallic, this.white, this.black, MaterialSurface.opaque);
         wall.mapping.scale = new Vector2(uvScale, uvScale);
         wall.validate();
@@ -74,15 +77,19 @@ export class InteriorMaterials {
     async loadOne(source) {
         const packed = source.name === CONFIG.curtainRod || source.name === "Curtains_worn", glass = source.name === CONFIG.glass;
         const load = async (name, space) => name === undefined ? undefined : this.loadTexture(source.texture(name), space);
-        const albedo = glass ? await this.loadTexture(CONFIG.glassAlbedo, TextureColorSpace.srgb) : (await load(source.get(CONFIG.albedo), TextureColorSpace.srgb) ?? this.white);
-        const normal = glass ? await this.loadTexture(CONFIG.glassNormal, TextureColorSpace.linear) : (await load(source.get(CONFIG.normal), TextureColorSpace.linear) ?? this.flatNormal);
-        const metalName = source.get(CONFIG.metallic), metal = await load(packed ? CONFIG.curtainMask : metalName, TextureColorSpace.linear);
-        const smooth = packed ? metal : await load(source.get(CONFIG.roughness), TextureColorSpace.linear);
+        const metalName = source.get(CONFIG.metallic);
         const aoName = metalName?.endsWith(CONFIG.metallicSuffix) ? metalName.substring(0, metalName.length - CONFIG.metallicSuffix.length) + CONFIG.aoSuffix : undefined;
-        const ao = packed ? metal : await load(aoName, TextureColorSpace.linear);
         const lampA = source.name === CONFIG.lampOn || source.name === CONFIG.lampOff, lampB = source.name === CONFIG.lampBOff, emissionName = source.get(CONFIG.emission);
-        const emission = lampA ? await this.loadTexture(CONFIG.lampAEmission, TextureColorSpace.srgb) :
-            lampB ? (await load(CONFIG.lampBEmission, TextureColorSpace.srgb)) : (await load(emissionName, TextureColorSpace.srgb) ?? this.black);
+        const [albedo, normal, metal, roughnessMap, aoMap, emission] = await loadBatch([
+            async () => glass ? this.loadTexture(CONFIG.glassAlbedo, TextureColorSpace.srgb) : await load(source.get(CONFIG.albedo), TextureColorSpace.srgb) ?? this.white,
+            async () => glass ? this.loadTexture(CONFIG.glassNormal, TextureColorSpace.linear) : await load(source.get(CONFIG.normal), TextureColorSpace.linear) ?? this.flatNormal,
+            () => load(packed ? CONFIG.curtainMask : metalName, TextureColorSpace.linear),
+            () => load(packed ? undefined : source.get(CONFIG.roughness), TextureColorSpace.linear),
+            () => load(packed ? undefined : aoName, TextureColorSpace.linear),
+            async () => lampA ? this.loadTexture(CONFIG.lampAEmission, TextureColorSpace.srgb) :
+                await load(lampB ? CONFIG.lampBEmission : emissionName, TextureColorSpace.srgb) ?? this.black,
+        ]);
+        const smooth = packed ? metal : roughnessMap, ao = packed ? metal : aoMap;
         const strength = lampA ? CONFIG.lampAEmissionStrength : lampB ? CONFIG.lampBEmissionStrength : emissionName !== undefined ? source.number(CONFIG.emissiveStrength, 1) : 0;
         const cutout = source.name === CONFIG.plants || source.name.startsWith(CONFIG.decalPrefix);
         const material = new PbrMaterial(source.name, albedo, normal, this.white, this.white, albedo, emission, glass ? MaterialSurface.transparent : cutout ? MaterialSurface.cutout : MaterialSurface.opaque);

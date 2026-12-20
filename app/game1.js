@@ -53,12 +53,18 @@ export class Game1 extends Game {
     configureLoadingSequence(sequence) {
         sequence.add(() => this.assets.loadGeometry(this.content));
         sequence.add(() => this.assets.loadMaterials(this.content));
-        sequence.add(async () => { this.sources = new ShaderContent(this.content); this.orm = await InteriorOrmBake.create(this.graphicsDevice, this.sources); this.graphicsDevice.beginFrame(); try {
-            this.orm.bake(this.assets.materialAssets);
-        }
-        finally {
-            this.graphicsDevice.endFrame();
-        } });
+        sequence.add(async () => {
+            this.sources = new ShaderContent(this.content);
+            await this.sources.preloadSources();
+            this.orm = await InteriorOrmBake.create(this.graphicsDevice, this.sources);
+            this.graphicsDevice.beginFrame();
+            try {
+                this.orm.bake(this.assets.materialAssets);
+            }
+            finally {
+                this.graphicsDevice.endFrame();
+            }
+        });
         sequence.add(async () => { this.puddle = await InteriorPuddleAssets.create(this.content, this.assets.materialAssets.black, this.assets.scene); });
         sequence.add(async () => { this.world = new InteriorConnectedWorld(this.assets, this.camera, this.window, this.warm, this.releaseRendering, this.memory); await this.warm(this.world.current, this.camera.view, this.camera.projection); });
         sequence.add(async () => {

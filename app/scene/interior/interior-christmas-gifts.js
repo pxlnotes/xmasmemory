@@ -7,6 +7,7 @@ import { INTERIOR_CHRISTMAS_CONFIG as TREE } from "./interior-christmas-config.j
 import { INTERIOR_CHRISTMAS_GIFTS_CONFIG as CONFIG } from "./interior-christmas-gifts-config.js";
 import { XMAS_CONFIG } from "../../gameplay/xmas-memory-config.js";
 import { resolveTextureAsset } from "./interior-texture-assets.js";
+import { loadBatch } from "../../load-batch.js";
 /** Four placements share geometry, each using its own authored PBR textures without runtime tint. */
 export async function appendChristmasGifts(content, scene, assets) {
     if (!CONFIG.enabled || !TREE.enabled)
@@ -19,10 +20,12 @@ export async function appendChristmasGifts(content, scene, assets) {
     for (let i = 0; i < CONFIG.instances.length; i += 1) {
         const instance = CONFIG.instances[i];
         const textureRoot = CONFIG.textureRoot + instance.textureFolder;
-        const albedo = await content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.albedo), colorOptions);
-        const normal = await content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.normal), dataOptions);
-        const roughness = await content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.roughness), dataOptions);
-        const metallic = await content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.metallic), dataOptions);
+        const [albedo, normal, roughness, metallic] = await loadBatch([
+            () => content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.albedo), colorOptions),
+            () => content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.normal), dataOptions),
+            () => content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.roughness), dataOptions),
+            () => content.loadTexture2D(resolveTextureAsset(textureRoot + CONFIG.metallic), dataOptions),
+        ]);
         // Neutral tint and an opaque mask preserve the authored wrapping, ribbons and bow exactly.
         const material = new PbrMaterial(CONFIG.partPrefix + instance.name, albedo, normal, roughness, metallic, assets.white, assets.black, MaterialSurface.opaque, CONFIG.metallicFactor);
         material.validate();

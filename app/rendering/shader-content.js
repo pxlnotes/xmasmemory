@@ -1,11 +1,24 @@
 import { Shader } from "@glooper/framework";
 import { SHADER_CONFIG as CONFIG } from "./shader-config.js";
+import { loadBatch } from "../load-batch.js";
 /** Shared immutable source text, separate mutable uniform resources per owning render pass/block. */
 export class ShaderContent {
     content;
     sources = new Map();
     constructor(content) {
         this.content = content;
+    }
+    async preloadSources() {
+        const shared = [
+            ...CONFIG.common, CONFIG.gBuffer, CONFIG.shadowCaster, CONFIG.lighting, CONFIG.forward,
+            CONFIG.sky, CONFIG.present, CONFIG.linearCopy, CONFIG.water, ...CONFIG.postPrograms,
+        ];
+        const interior = [CONFIG.packOrm, ...CONFIG.interiorPrograms];
+        const paths = [
+            ...shared.map(name => CONFIG.root + name + CONFIG.extension),
+            ...interior.map(name => CONFIG.interiorRoot + name + CONFIG.extension),
+        ];
+        await loadBatch(paths.map(path => () => this.read(path)));
     }
     async create(name, extended = true, instanced = false, interior = false, bloom = false, atmosphereCube = false) {
         let source = await this.read((interior ? CONFIG.interiorRoot : CONFIG.root) + name + CONFIG.extension);

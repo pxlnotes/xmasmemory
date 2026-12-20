@@ -78,6 +78,8 @@ export class InteriorExport {
     static async load(content) {
         const parts = [], materials = [], lights = [], colliders = new InteriorColliderData();
         const materialIndices = new Map();
+        // Share only the file data. Each room still resolves its own texture paths.
+        const materialFiles = new Map();
         for (let r = 0; r < CONFIG.rooms.length; r += 1) {
             const room = CONFIG.rooms[r], scene = CONFIG.scenes[r], root = CONFIG.root + room + "/";
             const json = Json.object(JSON.parse(await content.readText(content.resolveAssetUrl(root + scene, CONFIG.jsonExtension))), scene);
@@ -107,15 +109,21 @@ export class InteriorExport {
                     if (materialIndex === undefined) {
                         materialIndex = materials.length;
                         materialIndices.set(key, materialIndex);
-                        const text = await content.readText(content.resolveAssetUrl(CONFIG.materials + material, CONFIG.materialExtension)), lines = text.split(/\r?\n/), values = new Map();
-                        for (let l = 0; l < lines.length; l += 1) {
-                            const line = lines[l], colon = line.indexOf(":");
-                            if (colon < 0)
-                                continue;
-                            const name = line.substring(0, colon).trim();
-                            if (values.has(name))
-                                throw new Error(`Duplicate material field: ${key}/${name}.`);
-                            values.set(name, line.substring(colon + 1).trim());
+                        const url = content.resolveAssetUrl(CONFIG.materials + material, CONFIG.materialExtension);
+                        let values = materialFiles.get(url);
+                        if (values === undefined) {
+                            const fields = new Map();
+                            for (const line of (await content.readText(url)).split(/\r?\n/)) {
+                                const colon = line.indexOf(":");
+                                if (colon < 0)
+                                    continue;
+                                const name = line.substring(0, colon).trim();
+                                if (fields.has(name))
+                                    throw new Error(`Duplicate material field: ${key}/${name}.`);
+                                fields.set(name, line.substring(colon + 1).trim());
+                            }
+                            values = fields;
+                            materialFiles.set(url, values);
                         }
                         materials.push(new InteriorMaterial(room, material, values));
                     }
