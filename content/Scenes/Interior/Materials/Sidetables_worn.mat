@@ -1,0 +1,11 @@
+MaterialPackID:Sidetables_worn
+Effect:EffectDeferredMaterial
+Color:130,116,116,255
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Sidetables_worn_BaseColor
+NormalMap:Sidetables_worn_Normal
+MetallicMap:Sidetables_worn_BaseColor_Metallic
+RoughnessMap:Sidetables_worn_BaseColor_Roughness
+
+

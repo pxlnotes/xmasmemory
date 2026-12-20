@@ -1,0 +1,1304 @@
+{
+  "PointLights": [
+    {
+      "position": {
+        "X": -4.1,
+        "Y": 1.128,
+        "Z": -2.68399978
+      },
+      "radius": 10,
+      "color": {
+        "X": 245.377365,
+        "Y": 194.397385,
+        "Z": 135.420517
+      },
+      "intensity": 1,
+      "GameObject": {
+        "UniqueID": "30148"
+      }
+    },
+    {
+      "position": {
+        "X": -2.96984243,
+        "Y": 2.499,
+        "Z": -3.02999973
+      },
+      "radius": 10,
+      "color": {
+        "X": 242.9717,
+        "Y": 242.239365,
+        "Z": 228.072479
+      },
+      "intensity": 1.2,
+      "GameObject": {
+        "UniqueID": "29914"
+      }
+    }
+  ],
+  "GameObjects": [
+    {
+      "UniqueName": "Lamp_table_shade (3)[30186]",
+      "Material": [
+        {
+          "Name": "Lamps_B_off_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0,
+            "Y": 0.1805747,
+            "Z": 1.86264515e-8
+          },
+          "Size": {
+            "X": 0.179047555,
+            "Y": 0.361243874,
+            "Z": 0.179047555
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.1,
+          "Y": 0.69,
+          "Z": -2.68399978
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Lamp_table_shade[29874]",
+      "Material": [
+        {
+          "Name": "Lamps_B_off_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0,
+            "Y": 0.107431479,
+            "Z": 2.23517418e-8
+          },
+          "Size": {
+            "X": 0.3,
+            "Y": 0.217689946,
+            "Z": 0.3
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.099733,
+          "Y": 0.9812656,
+          "Z": -2.68399978
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Chair_kitchen[1398]",
+      "Material": [
+        {
+          "Name": "Chairs_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0,
+            "Y": 0.26,
+            "Z": 0.04
+          },
+          "Size": {
+            "X": 0.425912976,
+            "Y": 0.52,
+            "Z": 0.36
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -3.786,
+          "Y": 0,
+          "Z": -6
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 60.0000229,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Chair_kitchen (3)[1412]",
+      "Material": [
+        {
+          "Name": "Chairs_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0,
+            "Y": 0.26,
+            "Z": 0.04
+          },
+          "Size": {
+            "X": 0.425912976,
+            "Y": 0.52,
+            "Z": 0.36
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -3,
+          "Y": 0,
+          "Z": -6
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Floor_3x3_broken_A[18728]",
+      "Material": [
+        {
+          "Name": "Floor_wooden_A_worn"
+        },
+        {
+          "Name": "Floor_concrete_worn"
+        },
+        {
+          "Name": "Basement_woods_pipes_worn"
+        },
+        {
+          "Name": "Basement_props_A"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": -0.02,
+            "Z": 1.5
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 0.04,
+            "Z": 3.02
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": 0,
+          "Z": -7
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "WallIn_A_3x_bent_A (3)[19246]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Wall_A_plaster_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": 1.4,
+            "Z": 0.1
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 2.82,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": 0,
+          "Z": -7
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "WallIn_A_3x_bent_A (4)[14906]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Wall_A_plaster_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": 1.4,
+            "Z": 0.1
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 2.82,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -1.5,
+          "Y": 0,
+          "Z": -4
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 270,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Ceiling_3x3_broken_A[15598]",
+      "Material": [
+        {
+          "Name": "Exterior_planks_worn"
+        },
+        {
+          "Name": "Ceiling_plaster_worn"
+        },
+        {
+          "Name": "Basement_woods_pipes_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": -0.18,
+            "Z": 1.5
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 0.04,
+            "Z": 3.02
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": 3,
+          "Z": -7
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "WallIn_A_3x_door_broken_B[15834]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Wall_A_plaster_worn"
+        },
+        {
+          "Name": "Molding_white_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 2.55,
+            "Y": 1.4,
+            "Z": 0.1
+          },
+          "Size": {
+            "X": 0.92,
+            "Y": 2.8,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.49999952,
+          "Y": 0,
+          "Z": -2
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Doorframe_in_single[14976]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0.0000403523445,
+            "Y": 2.22,
+            "Z": -0.0182954073
+          },
+          "Size": {
+            "X": 1.25846481,
+            "Y": 0.12,
+            "Z": 0.280635327
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -2.99999952,
+          "Y": 0,
+          "Z": -2.00000024
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Door_mesh_A_L[1914]",
+      "Material": [
+        {
+          "Name": "Doors_white_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": -0.5184304,
+            "Y": 1.08361375,
+            "Z": 0.0316428244
+          },
+          "Size": {
+            "X": 1.05086076,
+            "Y": 2.16,
+            "Z": 0.045
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -2.48139954,
+          "Y": 0,
+          "Z": -1.85200024
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Door_mesh_multidirectional_A_L[1928]",
+      "Material": [
+        {
+          "Name": "Doors_white_clean"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": -0.483297169,
+            "Y": 1.08361375,
+            "Z": -0.00260518864
+          },
+          "Size": {
+            "X": 1.02083266,
+            "Y": 2.16,
+            "Z": 0.045
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -2.51779938,
+          "Y": 0,
+          "Z": -1.89800024
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Floor_2x3 (1)[3992]",
+      "Material": [
+        {
+          "Name": "Floor_wooden_A_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1,
+            "Y": -0.02,
+            "Z": 1.5
+          },
+          "Size": {
+            "X": 2.02,
+            "Y": 0.04,
+            "Z": 3.02
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": -9.184851e-17,
+          "Z": -1.99999869
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "WallOut_3x_window_static[23430]",
+      "Material": [
+        {
+          "Name": "Wallpanel_exterior_white_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": 0.3555,
+            "Z": 0.1
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 0.75,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": 0,
+          "Z": -7
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Window_single_static[23446]",
+      "Material": [
+        {
+          "Name": "Windowframe_worn"
+        },
+        {
+          "Name": "Exterior_trims_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": -0.003132373,
+            "Y": -0.32,
+            "Z": 0.0162444972
+          },
+          "Size": {
+            "X": 1.20144773,
+            "Y": 0.1,
+            "Z": 0.274587333
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -2.948,
+          "Y": 1,
+          "Z": -7
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 0.0000100179122,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Windowglass_A[23464]",
+      "Material": [
+        {
+          "Name": "Windowglass_worn"
+        }
+      ]
+    },
+    {
+      "UniqueName": "Foundation_3x[8362]",
+      "Material": [
+        {
+          "Name": "Exterior_concrete_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": 0.25,
+            "Z": 0.04
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 0.52,
+            "Z": 0.04
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": -0.5,
+          "Z": -7
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "WallIn_A_3x_window_broken_B[11784]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Wall_A_plaster_worn"
+        },
+        {
+          "Name": "Molding_white_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.5,
+            "Y": 0.3555,
+            "Z": 0.1
+          },
+          "Size": {
+            "X": 3.02,
+            "Y": 0.75,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -1.44200039,
+          "Y": 0,
+          "Z": -6.999999
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 0.0000100179122,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Curtains_short_singlewindow[22790]",
+      "Material": [
+        {
+          "Name": "Curtains_rod"
+        }
+      ]
+    },
+    {
+      "UniqueName": "Curtain_short_A[22798]",
+      "Material": [
+        {
+          "Name": "Curtains_worn"
+        }
+      ]
+    },
+    {
+      "UniqueName": "Curtain_short_B[22806]",
+      "Material": [
+        {
+          "Name": "Curtains_worn"
+        }
+      ]
+    },
+    {
+      "UniqueName": "Floor_2x3[25730]",
+      "Material": [
+        {
+          "Name": "Floor_wooden_A_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1,
+            "Y": -0.02,
+            "Z": 1.5
+          },
+          "Size": {
+            "X": 2.02,
+            "Y": 0.04,
+            "Z": 3.02
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.49999952,
+          "Y": 0,
+          "Z": -4
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "WallIn_A_2x_bent_A[9976]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Wall_A_plaster_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1,
+            "Y": 1.4,
+            "Z": 0.1
+          },
+          "Size": {
+            "X": 2.02,
+            "Y": 2.82,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.49999952,
+          "Y": 0,
+          "Z": -4
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Lamp_ceiling_ball[30068]",
+      "Material": [
+        {
+          "Name": "Lamps_A_on_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.49011612e-8,
+            "Y": -0.1,
+            "Z": -5.58793545e-8
+          },
+          "Size": {
+            "X": 0.01,
+            "Y": 0.2,
+            "Z": 0.01
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -2.96984243,
+          "Y": 2.8,
+          "Z": -3.02999973
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Lamp_ceiling_ball[29940]",
+      "Material": [
+        {
+          "Name": "Lamps_A_on_worn"
+        }
+      ]
+    },
+    {
+      "UniqueName": "Painting_R[11014]",
+      "Material": [
+        {
+          "Name": "Paintings"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": -2.98023224e-8,
+            "Y": -0.0004943535,
+            "Z": 0.005319274
+          },
+          "Size": {
+            "X": 0.363636374,
+            "Y": 0.497751057,
+            "Z": 0.0456202254
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -2.03499937,
+          "Y": 1.673,
+          "Z": -2.11499953
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 180,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.05807447,
+          "Y": 1.05807447,
+          "Z": 1.05807447
+        }
+      }
+    },
+    {
+      "UniqueName": "Painting_D[2166]",
+      "Material": [
+        {
+          "Name": "Paintings"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0,
+            "Y": -0.0007324219,
+            "Z": 0.0184655227
+          },
+          "Size": {
+            "X": 0.69754833,
+            "Y": 0.5344141,
+            "Z": 0.06264808
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.385,
+          "Y": 1.805,
+          "Z": -2.96899986
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Side_table_C (1)[2736]",
+      "Material": [
+        {
+          "Name": "Sidetables_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": -2.98023224e-8,
+            "Y": 0.675,
+            "Z": -1.49011612e-8
+          },
+          "Size": {
+            "X": 0.867183864,
+            "Y": 0.03,
+            "Z": 0.4748148
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.12599945,
+          "Y": 0,
+          "Z": -2.90499973
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Side_table_C_drawer[2764]",
+      "Material": [
+        {
+          "Name": "Sidetables_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.49011612e-8,
+            "Y": -3.91155481e-8,
+            "Z": 0
+          },
+          "Size": {
+            "X": 0.7683574,
+            "Y": 0.08234139,
+            "Z": 0.03
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -3.88469934,
+          "Y": 0.6008,
+          "Z": -2.90209985
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Pencil_holder (1)[26034]",
+      "Material": [
+        {
+          "Name": "Small_table_props_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0.00239322055,
+            "Y": 0.08177392,
+            "Z": -0.00551746227
+          },
+          "Size": {
+            "X": 0.05962973,
+            "Y": 0.163547844,
+            "Z": 0.06328426
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.249836,
+          "Y": 0.69,
+          "Z": -3.20008063
+        },
+        "worldRotation": {
+          "X": 0.000002504478,
+          "Y": 0,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Pencil_post_it (1)[24844]",
+      "Material": [
+        {
+          "Name": "Small_table_props_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": -0.0187922735,
+            "Y": 0.0034470323,
+            "Z": 0.02596361
+          },
+          "Size": {
+            "X": 0.123261794,
+            "Y": 0.0074048196,
+            "Z": 0.159097433
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.09,
+          "Y": 0.69,
+          "Z": -3.15399981
+        },
+        "worldRotation": {
+          "X": 0.00000250447761,
+          "Y": 263.6773,
+          "Z": 2.03555475e-13
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Painkillers_B (1)[20920]",
+      "Material": [
+        {
+          "Name": "Small_table_props_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 8.568168e-8,
+            "Y": 0.0133582018,
+            "Z": 0
+          },
+          "Size": {
+            "X": 0.106392488,
+            "Y": 0.0267164074,
+            "Z": 0.07652815
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.22299957,
+          "Y": 0.69,
+          "Z": -2.99499965
+        },
+        "worldRotation": {
+          "X": 0.00000250447829,
+          "Y": 331.304474,
+          "Z": 1.01777751e-13
+        },
+        "worldScaleSigned": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        }
+      }
+    },
+    {
+      "UniqueName": "Light_switch (21)[1274]",
+      "Material": [
+        {
+          "Name": "Misc_prop_set_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 0,
+            "Y": 0,
+            "Z": -0.008792152
+          },
+          "Size": {
+            "X": 0.07962629,
+            "Y": 0.1333642,
+            "Z": 0.0125069888
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.385,
+          "Y": 1.203,
+          "Z": -3.683
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "WallIn_A_column_small_broken_A[13266]",
+      "Material": [
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Molding_white_worn"
+        },
+        {
+          "Name": "Wall_A_plaster_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1.49011612e-7,
+            "Y": 1.4,
+            "Z": 2.682209e-7
+          },
+          "Size": {
+            "X": 0.35,
+            "Y": 2.8,
+            "Z": 0.35
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": 0,
+          "Z": -4
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    },
+    {
+      "UniqueName": "Ceiling_2x3[5822]",
+      "Material": [
+        {
+          "Name": "Ceiling_plaster_worn"
+        }
+      ],
+      "Collider": {
+        "BoxCollider": {
+          "Center": {
+            "X": 1,
+            "Y": -0.18,
+            "Z": 1.5
+          },
+          "Size": {
+            "X": 2.02,
+            "Y": 0.04,
+            "Z": 3.02
+          }
+        }
+      },
+      "Transforms": {
+        "worldPositionSigned": {
+          "X": -4.5,
+          "Y": 3,
+          "Z": -4
+        },
+        "worldRotation": {
+          "X": 0,
+          "Y": 90,
+          "Z": 0
+        },
+        "worldScaleSigned": {
+          "X": 1.00000024,
+          "Y": 1,
+          "Z": 1.00000024
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+MaterialPackID:Windowframe_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Windowframe_worn_BaseColor
+NormalMap:Windowframe_worn_Normal
+MetallicMap:Windowframe_worn_BaseColor_Metallic
+RoughnessMap:Windowframe_worn_BaseColor_Roughness
+
+

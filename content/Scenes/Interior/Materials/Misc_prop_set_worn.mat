@@ -1,0 +1,11 @@
+MaterialPackID:Misc_prop_set_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Misc_prop_set_worn_BaseColor
+NormalMap:Misc_prop_set_worn_Normal
+MetallicMap:Misc_prop_set_worn_BaseColor_Metallic
+RoughnessMap:Misc_prop_set_worn_BaseColor_Roughness
+
+

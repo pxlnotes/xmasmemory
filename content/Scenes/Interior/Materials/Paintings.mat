@@ -1,0 +1,11 @@
+MaterialPackID:Paintings
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Paintings_BaseColor
+NormalMap:Paintings_Normal
+MetallicMap:Paintings_BaseColor_Metallic
+RoughnessMap:Paintings_BaseColor_Roughness
+
+

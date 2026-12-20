@@ -1,0 +1,11 @@
+MaterialPackID:Basement_props_A
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Basement_props_A_BaseColor
+NormalMap:Basement_props_A_Normal
+MetallicMap:Basement_props_A_BaseColor_Metallic
+RoughnessMap:Basement_props_A_BaseColor_Roughness
+
+

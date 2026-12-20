@@ -1,0 +1,11 @@
+MaterialPackID:Basement_woods_pipes_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Basement_woods_pipe_worn_BaseColor
+NormalMap:Basement_woods_pipe_worn_Normal
+MetallicMap:Basement_woods_pipe_worn_BaseColor_Metallic
+RoughnessMap:Basement_woods_pipe_worn_BaseColor_Roughness
+
+

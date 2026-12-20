@@ -1,0 +1,11 @@
+MaterialPackID:Molding_white_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Molding_white_worn_BaseColor
+NormalMap:Molding_white_worn_Normal
+MetallicMap:Molding_white_worn_BaseColor_Metallic
+RoughnessMap:Molding_white_worn_BaseColor_Roughness
+
+

@@ -1,0 +1,11 @@
+MaterialPackID:Windowglass_worn
+Effect:EffectForwardMaterial
+Color:187,160,135,255
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Windowglass_worn_BaseColor
+NormalMap:Windowglass_worn_Normal
+MetallicMap:Windowglass_worn_BaseColor_Metallic
+RoughnessMap:Windowglass_worn_BaseColor_Roughness
+
+

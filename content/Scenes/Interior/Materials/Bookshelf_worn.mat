@@ -1,0 +1,11 @@
+MaterialPackID:Bookshelf_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Bookshelf_worn_BaseColor
+NormalMap:Bookshelf_worn_Normal
+MetallicMap:Bookshelf_worn_BaseColor_Metallic
+RoughnessMap:Bookshelf_worn_BaseColor_Roughness
+
+

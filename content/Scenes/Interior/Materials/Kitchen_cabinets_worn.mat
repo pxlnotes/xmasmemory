@@ -1,0 +1,11 @@
+MaterialPackID:Kitchen_cabinets_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Kitchen_cabinets_worn_BaseColor
+NormalMap:Kitchen_cabinets_worn_Normal
+MetallicMap:Kitchen_cabinets_worn_BaseColor_Metallic
+RoughnessMap:Kitchen_cabinets_worn_BaseColor_Roughness
+
+

@@ -1,0 +1,11 @@
+MaterialPackID:Small_table_props_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Small_table_props_worn_BaseColor
+NormalMap:Small_table_props_worn_Normal
+MetallicMap:Small_table_props_worn_BaseColor_Metallic
+RoughnessMap:Small_table_props_worn_BaseColor_Roughness
+
+

@@ -1,0 +1,11 @@
+MaterialPackID:Wall_A_plaster_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Wall_A_plaster_worn_BaseColor
+NormalMap:Wall_A_plaster_worn_Normal
+MetallicMap:Wall_A_plaster_worn_BaseColor_Metallic
+RoughnessMap:Wall_A_plaster_worn_BaseColor_Roughness
+
+

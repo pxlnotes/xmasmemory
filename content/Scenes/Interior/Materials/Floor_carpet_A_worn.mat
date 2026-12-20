@@ -1,0 +1,11 @@
+MaterialPackID:Floor_carpet_A_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Floor_carpet_worn_Basecolor
+NormalMap:Floor_carpet_Normal
+MetallicMap:Floor_carpet_worn_Basecolor_Metallic
+RoughnessMap:Floor_carpet_worn_Basecolor_Roughness
+
+

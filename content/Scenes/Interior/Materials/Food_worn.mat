@@ -1,0 +1,11 @@
+MaterialPackID:Food_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Food_worn_BaseColor
+NormalMap:Food_worn_Normal
+MetallicMap:Food_worn_BaseColor_Metallic
+RoughnessMap:Food_worn_BaseColor_Roughness
+
+

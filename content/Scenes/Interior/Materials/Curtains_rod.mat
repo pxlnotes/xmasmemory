@@ -1,0 +1,11 @@
+MaterialPackID:Curtains_rod
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Curtains_clean_Basecolor
+NormalMap:Curtains_Normal
+MetallicMap:Curtains_clean_Basecolor_Metallic
+RoughnessMap:Curtains_clean_Basecolor_Roughness
+
+

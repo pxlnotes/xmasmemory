@@ -1,0 +1,33 @@
+export const GAME_CONFIG = Object.freeze({
+    windowTitle: "XmasMemory v0.79.7",
+    canvasId: "glooper-canvas",
+    contentRequestCache: "default",
+    errorElementId: "glooper-error",
+    loadingElementId: "glooper-loading",
+    deviceLimits: Object.freeze({
+        maxColorAttachments: 6,
+        maxColorAttachmentBytesPerSample: 52,
+        maxVertexAttributes: 13,
+        maxVertexBuffers: 3,
+        maxSampledTexturesPerShaderStage: 16,
+        maxSamplersPerShaderStage: 16,
+        maxUniformBufferBindingSize: 16384,
+        maxTextureDimension2D: 3072,
+    }),
+    deviceFeatures: Object.freeze(["float32-filterable"]),
+    windowIconPath: "./xmasmemicon.ico",
+    backgroundMusic: Object.freeze({
+        url: "Audio/XmasMemory-SilentNight.useaudio",
+        endingUrl: "Audio/XmasMemory-JingleBells.useaudio",
+        endingFadeInSeconds: .25,
+        volume: 0.36,
+        fadeInSeconds: 2,
+        muteTimeConstant: .015,
+    }),
+    clearColor: Object.freeze({
+        r: 0.08,
+        g: 0.12,
+        b: 0.20,
+        a: 1.0,
+    }),
+});

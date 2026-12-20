@@ -1,0 +1,11 @@
+MaterialPackID:Interior_plants_worn
+Effect:EffectDeferredMaterial
+Color:255,0,255,255
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Interior_plants_worn_BaseColor
+NormalMap:Interior_plants_worn_Normal
+MetallicMap:Interior_plants_worn_BaseColor_Metallic
+RoughnessMap:Interior_plants_worn_BaseColor_Roughness
+
+

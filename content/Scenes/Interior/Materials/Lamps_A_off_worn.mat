@@ -1,0 +1,12 @@
+MaterialPackID:Lamps_A_off_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Lamps_A_on_worn_BaseColor
+NormalMap:Lamps_A_on_worn_Normal
+MetallicMap:Lamps_A_on_worn_BaseColor_Metallic
+RoughnessMap:Lamps_A_on_worn_BaseColor_Roughness
+EmissionMap:Yellow
+EmissiveStrength:0.8f
+

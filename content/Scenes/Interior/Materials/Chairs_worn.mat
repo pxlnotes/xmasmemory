@@ -1,0 +1,11 @@
+MaterialPackID:Chairs_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Chairs_worn_BaseColor
+NormalMap:Chairs_worn_Normal
+MetallicMap:Chairs_worn_BaseColor_Metallic
+RoughnessMap:Chairs_worn_BaseColor_Roughness
+
+

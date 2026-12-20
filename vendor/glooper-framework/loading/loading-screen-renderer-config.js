@@ -1,0 +1,23 @@
+import { Color } from "../graphics/color.js";
+export const LOADING_SCREEN_RENDERER_CONFIG = Object.freeze({
+    defaultAssetName: "frameworkloading.png",
+    logoModelName: "FrameworkLoadingLogo",
+    spinnerModelName: "FrameworkLoadingSpinner",
+    spinnerSegmentCount: 48,
+    logoViewportRatio: 0.56,
+    logoMaximumWidthRatio: 0.72,
+    spinnerRadiusViewportRatio: 0.035,
+    spinnerMinimumRadius: 18,
+    spinnerMaximumRadius: 34,
+    spinnerMarginViewportRatio: 0.035,
+    spinnerMinimumMargin: 20,
+    spinnerMaximumMargin: 38,
+    spinnerGapRadians: 1.3,
+    spinnerRotationPeriodSeconds: 0.85,
+    nearPlaneDistance: 0.1,
+    farPlaneDistance: 10,
+    renderDepth: -1,
+    backgroundColor: new Color(0.008, 0.01, 0.008, 1),
+    spinnerTailColor: new Color(0.42, 0.72, 0, 0.16),
+    spinnerHeadColor: new Color(0.72, 1, 0, 1),
+});

@@ -1,0 +1,11 @@
+MaterialPackID:Floor_concrete_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Floor_concrete_clean_BaseColor
+NormalMap:Floor_concrete_clean_Normal
+MetallicMap:Floor_concrete_clean_BaseColor_Metallic
+RoughnessMap:Floor_concrete_clean_BaseColor_Roughness
+
+

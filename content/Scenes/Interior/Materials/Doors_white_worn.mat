@@ -1,0 +1,11 @@
+MaterialPackID:Doors_white_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Doors_white_worn_BaseColor
+NormalMap:Doors_white_worn_Normal
+MetallicMap:Doors_white_worn_BaseColor_Metallic
+RoughnessMap:Doors_white_worn_BaseColor_Roughness
+
+

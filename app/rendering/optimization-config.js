@@ -1,0 +1,2 @@
+export const OCCLUSION_CONFIG = Object.freeze({ poolSize: 72, queriesPerFrame: 24, maximumAge: 3, pixelPadding: 2, depthPadding: .00001, program: "occlusion-proxy", bounds: "ProxyBounds", depth: "ProxyDepth" });
+export const MATERIAL_BAKE_CONFIG = Object.freeze({ program: "material-bake", baseNormal: "BaseNormal", detailHeight: "DetailHeight", detailUv: "DetailUv", strength: "Strength", normalY: "NormalY" });

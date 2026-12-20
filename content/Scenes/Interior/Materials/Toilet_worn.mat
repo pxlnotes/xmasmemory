@@ -1,0 +1,11 @@
+MaterialPackID:Toilet_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Toilet_worn_BaseColor
+NormalMap:Toilet_worn_Normal
+MetallicMap:Toilet_worn_BaseColor_Metallic
+RoughnessMap:Toilet_worn_BaseColor_Roughness
+
+

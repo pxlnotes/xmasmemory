@@ -1,0 +1,17 @@
+export const PhysicsAssetConfig = {
+    meshFileExtension: ".obj",
+    coordinateSystem: "X-right_Y-up_Z-forward",
+    units: "meter_kilogram_second_radian",
+    boatFileExtension: ".dpb",
+    boatFormat: "DynamicPhysicsEngine.Boat",
+    boatFormatVersion: 2,
+    motorcycleFileExtension: ".dpm",
+    motorcycleFormat: "DynamicPhysicsEngine.Motorcycle",
+    motorcycleFormatVersion: 1,
+    aircraftFileExtension: ".dpp",
+    aircraftFormat: "DynamicPhysicsEngine.Aircraft",
+    aircraftFormatVersion: 1,
+    helicopterFileExtension: ".dph",
+    helicopterFormat: "DynamicPhysicsEngine.Helicopter",
+    helicopterFormatVersion: 1,
+};

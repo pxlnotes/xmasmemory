@@ -1,0 +1,10 @@
+MaterialPackID:Kitchen_marble_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Marble_worn_BaseColor
+MetallicMap:Marble_worn_BaseColor_Metallic
+RoughnessMap:Marble_worn_BaseColor_Roughness
+
+

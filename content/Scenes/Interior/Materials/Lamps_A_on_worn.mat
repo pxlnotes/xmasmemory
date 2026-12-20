@@ -1,0 +1,13 @@
+MaterialPackID:Lamps_A_on_worn
+Effect:EffectDeferredMaterial
+Color:25,180,18,255
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Lamps_A_on_worn_BaseColor
+NormalMap:Lamps_A_on_worn_Normal
+MetallicMap:Lamps_A_on_worn_BaseColor_Metallic
+RoughnessMap:Lamps_A_on_worn_BaseColor_Roughness
+EmissionMap:Lamps_A_on_worn_Emissive
+EmissiveStrength:1.103651
+
+

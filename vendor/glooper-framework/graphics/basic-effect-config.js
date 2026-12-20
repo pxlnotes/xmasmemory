@@ -1,0 +1,15 @@
+export const BASIC_EFFECT_CONFIG = Object.freeze({
+    shaderAssetName: "Shaders/BasicEffect",
+    worldUniform: "World",
+    viewUniform: "View",
+    projectionUniform: "Projection",
+    diffuseColorUniform: "DiffuseColor",
+    alphaUniform: "Alpha",
+    textureEnabledUniform: "TextureEnabled",
+    vertexColorEnabledUniform: "VertexColorEnabled",
+    lightingEnabledUniform: "LightingEnabled",
+    lightDirectionUniform: "LightDirection",
+    ambientLightColorUniform: "AmbientLightColor",
+    textureSamplerUniform: "TextureSampler",
+    textureSlot: 0,
+});

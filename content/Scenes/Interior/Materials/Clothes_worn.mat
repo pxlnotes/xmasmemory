@@ -1,0 +1,11 @@
+MaterialPackID:Clothes_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Clothes_worn_BaseColor
+NormalMap:Clothes_worn_Normal
+MetallicMap:Clothes_worn_BaseColor_Metallic
+RoughnessMap:Clothes_worn_BaseColor_Roughness
+
+

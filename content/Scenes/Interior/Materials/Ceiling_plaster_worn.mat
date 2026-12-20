@@ -1,0 +1,11 @@
+MaterialPackID:Ceiling_plaster_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Ceiling_plaster_worn_BaseColor
+NormalMap:Ceiling_plaster_worn_Normal
+MetallicMap:Ceiling_plaster_worn_BaseColor_Metallic
+RoughnessMap:Ceiling_plaster_worn_BaseColor_Roughness
+
+

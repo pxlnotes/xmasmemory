@@ -1,0 +1,11 @@
+MaterialPackID:Wardrobe_worn
+Effect:EffectDeferredMaterial
+Color:209,209,209,255
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Wardrobe_worn_BaseColor
+NormalMap:Wardrobe_worn_Normal
+MetallicMap:Wardrobe_worn_BaseColor_Metallic
+RoughnessMap:Wardrobe_worn_BaseColor_Roughness
+
+

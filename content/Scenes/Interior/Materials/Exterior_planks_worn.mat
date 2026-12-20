@@ -1,0 +1,11 @@
+MaterialPackID:Exterior_planks_worn
+Effect:EffectDeferredMaterial
+Color:White
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:Exterior_planks_worn_BaseColor
+NormalMap:Exterior_planks_worn_Normal
+MetallicMap:Exterior_planks_worn_BaseColor_Metallic
+RoughnessMap:Exterior_planks_worn_BaseColor_Roughness
+
+

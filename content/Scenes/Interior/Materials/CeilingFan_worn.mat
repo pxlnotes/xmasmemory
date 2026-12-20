@@ -1,0 +1,13 @@
+MaterialPackID:CeilingFan_worn
+Effect:EffectDeferredMaterial
+Color:248,248,248,255
+Roughness:0.03f
+Metalness:0.03f
+AlbedoMap:CeilingFan_worn_BaseColor
+NormalMap:CeilingFan_worn_Normal
+MetallicMap:CeilingFan_worn_BaseColor_Metallic
+RoughnessMap:CeilingFan_worn_BaseColor_Roughness
+EmissionMap:CeilingFan_worn_Emissive
+EmissiveStrength:1.976675
+
+

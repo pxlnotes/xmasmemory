@@ -1,0 +1,26 @@
+// @parameter CameraPosition vector3 1 fragment
+// @parameter DirectionCount int 1 fragment
+// @parameter PointCount int 1 fragment
+// @parameter SpotCount int 1 fragment
+// @parameter DirectionData vector3 6 fragment
+// @parameter DirectionColor vector4 6 fragment
+// @parameter PointData vector4 32 fragment
+// @parameter PointColor vector4 32 fragment
+// @parameter SpotData vector4 32 fragment
+// @parameter SpotColor vector4 32 fragment
+// @parameter SpotDirection vector3 32 fragment
+// @parameter SpotCone vector2 32 fragment
+// @parameter DirectionContribution vector2 6 fragment
+// @parameter PointContribution vector2 32 fragment
+// @parameter SpotContribution vector2 32 fragment
+// @parameter StyleEnabled int 1 fragment
+// @parameter DiffuseStyle vector4 1 fragment
+// @parameter SpecularStyle vector4 1 fragment
+// @parameter RimStyle vector4 1 fragment
+// @parameter DiffuseLow vector3 1 fragment
+// @parameter DiffuseMiddle vector3 1 fragment
+// @parameter DiffuseHigh vector3 1 fragment
+// @parameter SpecularTint vector3 1 fragment
+// @parameter RimColor vector3 1 fragment
+// @parameter EnvironmentStyle vector2 1 fragment
+const PI:f32=3.141592653589793;
